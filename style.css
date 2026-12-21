@@ -19,7 +19,7 @@
 }
 .test {
   text-align: center;
-  border: 2px solid red;
+  /* border: 2px solid red; */
 }
 .Git button {
   background-color: black;
@@ -30,3 +30,8 @@
   border-radius: 20px;
 }
 
+@media (max-width: 425px) {
+}
+@media (min-width: 425px) and (max-width: 768px) .Git {
+  border: none;
+}
